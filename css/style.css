@@ -1,0 +1,367 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+/* =========================
+   DESIGN SYSTEM
+========================= */
+:root {
+  --primary: #ff7a18;
+  --secondary: #ff4d6d;
+  --gradient: linear-gradient(135deg, #ff7a18, #ff4d6d);
+  --bg: #f9fafb;
+  --white: #ffffff;
+  --text-dark: #1f2933;
+  --text-muted: #6b7280;
+  --border: #e5e7eb;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --card: #ffffff;
+  --radius: 18px;
+  --primary-soft: rgba(255, 122, 24, 0.15);
+}
+
+/* =========================
+   TOP NAVIGATION
+========================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.nav-links a,
+.nav-links button {
+  margin-left: 25px;
+  text-decoration: none;
+  color: var(--text-dark);
+  font-weight: 500;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.nav-links button:hover {
+  color: var(--secondary);
+}
+/* =====================================================
+   HEADER / NAVIGATION
+===================================================== */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: white;
+  color: white;
+  position: relative; /* important for mobile menu */
+}
+
+.logo {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+
+/* =========================
+   HERO
+========================= */
+/* =========================
+   Header Styles
+========================= */
+
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.hero {
+  background: linear-gradient(135deg, #ff7a18, #ff3c3c, #ff2c7d);
+  color: black;
+  min-height: 70vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+
+
+
+
+.hero-content h1 {
+  font-size: 5rem;
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+
+.hero-content h1 span {
+ background: linear-gradient(
+  90deg,
+  #ff6a00 0%,
+  #ff7a18 30%,
+  #ff2c7d 70%,
+  #d6005c 100%
+);
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto;
+  color: #f0f0f0;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 26px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: white;
+  background: var(--gradient);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-outline {
+  background: transparent;
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background: #111827;
+  color: #9ca3af;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* Style for the Explore Learn & Play title */
+.section-title {
+  text-align: center;         /* Center the title */
+  font-size: 2.4rem;          /* Slightly larger */
+  font-weight: 700;           /* Bold */
+  color: var(--primary);      /* Matches your brand color */
+  margin-bottom: 10px;        /* Space below the title */
+  text-transform: uppercase;  /* Optional: makes the title uppercase */
+  letter-spacing: 1px;        /* Slight spacing between letters */
+}
+
+
+/* =========================
+   SLIDING CARDS SECTION
+========================= */
+.sliding-cards-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f8fafc, #eef2f7);
+  overflow: hidden;
+  position: relative; /* ensures absolute elements inside won't break layout */
+}
+
+.section-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+/* Slider container */
+.slider {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  margin-top: 40px;
+}
+
+/* Track that moves */
+.slider-track {
+  display: flex;
+  gap: 30px;
+  width: max-content;
+  animation: slide-left 30s linear infinite;
+}
+
+/* Individual cards */
+.slide-card-link {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.slide-card {
+  width: 300px;
+  min-width: 300px;
+  background: var(--card);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.slide-card:hover {
+  transform: translateY(-6px);
+  z-index: 2; /* bring hovered card above others */
+}
+
+.card-image {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--primary-soft);
+  font-size: 2.5rem; /* emoji/game icon size */
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.card-content {
+  padding: 18px;
+  text-align: center;
+}
+
+.card-content h3 {
+  font-size: 1.1rem;
+  margin-bottom: 8px;
+  color: var(--primary);
+}
+
+.card-content p {
+  font-size: 0.95rem;
+  color: #555;
+}
+
+/* Sliding animation */
+@keyframes slide-left {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%); /* scroll half the track */
+  }
+}
+
+/* Pause animation when hovering the slider */
+.slider:hover .slider-track {
+  animation-play-state: paused;
+}
+
+
+/* =========================
+   WHY CHOOSE SECTION
+========================= */
+
+.intro.highlight-intro {
+  margin: 80px auto;
+  padding: 60px 20px;
+  max-width: 1100px;
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.intro.highlight-intro h2 {
+  text-align: center;
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+}
+
+.intro.highlight-intro p.intro-lead {
+  text-align: center;
+  color: var(--text-dark);
+  font-size: 1.05rem;
+  margin-bottom: 50px;
+}
+
+/* Points grid */
+.intro-points {
+  display: grid;
+  gap: 30px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.intro-points .point {
+  background: var(--primary-soft);
+  border-radius: var(--radius);
+  padding: 26px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.intro-points .point:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+}
+
+.intro-points .point strong {
+  display: block;
+  color: var(--primary);
+  font-size: 1.05rem;
+  margin-bottom: 8px;
+}
+
+.intro-points .point span {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+
+

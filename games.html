@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learn & Play – Web Games</title>
+  <link rel="stylesheet" href="css/game.css" />
+</head>
+<body>
+
+<!-- =========================
+     TOP BAR
+========================= -->
+<header class="topbar">
+  <h1>🎓 Learn & Play <span class="badge">Games</span></h1>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn</a>
+    <a href="games.html" class="active">Games</a>
+    <a href="quizzes.html">Quizzes</a>
+  </nav>
+</header>
+
+<!-- =========================
+     GAME VIEW (FOCUS MODE)
+========================= -->
+<section id="gameView" class="game-view hidden">
+  <div class="game-view-card">
+    <button class="close-game" onclick="closeGame()">✖</button>
+
+    <!-- JS injects FULL game UI here -->
+    <div id="gameContent"></div>
+
+  </div>
+</section>
+
+<!-- =========================
+     GAME GRID
+========================= -->
+<section class="game-page">
+  <h2 class="page-title">🎮 Learning Games</h2>
+
+  <div class="games-grid">
+
+    <!-- HTML -->
+    <div class="game-card">
+      <div class="game-image">🧩 HTML</div>
+      <h3>HTML Tag Puzzle</h3>
+      <p>Learn correct HTML structure.</p>
+      <button class="play-btn" onclick="openGame('html')">Play</button>
+    </div>
+
+    <!-- CSS -->
+    <div class="game-card">
+      <div class="game-image">🎨 CSS</div>
+      <h3>CSS Box Model</h3>
+      <p>Spacing, padding, borders.</p>
+      <button class="play-btn" onclick="openGame('css')">Play</button>
+    </div>
+
+    <!-- JS DEBUG -->
+    <div class="game-card">
+      <div class="game-image">🐞 JS</div>
+      <h3>JS Debug Quest</h3>
+      <p>Find bugs in JavaScript.</p>
+      <button class="play-btn" onclick="openGame('js')">Play</button>
+    </div>
+
+    <!-- LOGIC -->
+    <div class="game-card">
+      <div class="game-image">🧠 Logic</div>
+      <h3>JS Logic Builder</h3>
+      <p>Operators & conditions.</p>
+      <button class="play-btn" onclick="openGame('logic')">Play</button>
+    </div>
+
+    <!-- DOM -->
+    <div class="game-card">
+      <div class="game-image">🎯 DOM</div>
+      <h3>DOM Challenge</h3>
+      <p>Manipulate the page with JS.</p>
+      <button class="play-btn" onclick="openGame('dom')">Play</button>
+    </div>
+
+    <!-- MAZE -->
+    <div class="game-card">
+      <div class="game-image">🌀 Maze</div>
+      <h3>Logic Maze</h3>
+      <p>Plan your moves.</p>
+      <button class="play-btn" onclick="openGame('maze')">Play</button>
+    </div>
+
+    <!-- EVENT -->
+    <div class="game-card">
+      <div class="game-image">⚡ Reaction</div>
+      <h3>Event Catcher</h3>
+      <p>Click the correct items.</p>
+      <button class="play-btn" onclick="openGame('event')">Play</button>
+    </div>
+
+    <!-- MEMORY -->
+    <div class="game-card">
+      <div class="game-image">🃏 Memory</div>
+      <h3>Memory Match</h3>
+      <p>Match pairs from memory.</p>
+      <button class="play-btn" onclick="openGame('memory')">Play</button>
+    </div>
+
+    <!-- DRAG & DROP -->
+    <div class="game-card">
+      <div class="game-image">📦 Drag</div>
+      <h3>Drag & Drop HTML</h3>
+      <p>Order HTML tags correctly.</p>
+      <button class="play-btn" onclick="openGame('dragdrop')">Play</button>
+    </div>
+
+    <!-- SANDBOX -->
+    <div class="game-card">
+      <div class="game-image">🛠️ Sandbox</div>
+      <h3>Creative Sandbox</h3>
+      <p>Experiment with CSS & JS.</p>
+      <button class="play-btn" onclick="openGame('sandbox')">Play</button>
+    </div>
+
+  </div>
+  <div data-bs-toggle="tooltip" title="Tooltip on a div!" style="width:150px; border:1px solid #ccc; padding:10px;">
+  Hover over this box
+</div>
+
+</section>
+
+   <footer style="background-color: #0f1626; color: #cfd8e3; text-align: center; padding: 30px 20px; font-family: Arial, sans-serif;">
+  <h3 style="margin-bottom: 10px;">Contact Us</h3>
+  <p style="margin: 5px 0;">Email: <a href="mailto:support@learnplay.com" style="color: #1e90ff; text-decoration: none;">support@learnplay.com</a></p>
+  <p style="margin: 5px 0;">Phone: <a href="tel:+1234567890" style="color: #1e90ff; text-decoration: none;">+251 9 567 89345
+</a></p>
+  <p style="margin: 5px 0;">Address:  Bole Sub-city, Woreda 04, Addis Ababa, Ethiopia</p>
+</footer>
+
+<!-- IMPORTANT: JS loaded at END -->
+<script src="js/game.js"></script>
+</body>
+</html>

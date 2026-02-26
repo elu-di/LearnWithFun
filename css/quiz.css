@@ -1,0 +1,225 @@
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: #f9fafb;
+  color: #1f2933;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================
+   TOP NAVIGATION
+========================= */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ff7a18;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  font-weight: 500;
+  color: #1f2933;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #ff4d6d;
+}
+
+/* =========================
+   PAGE HERO
+========================= */
+.page-hero {
+  text-align: center;
+  padding: 60px 20px 40px;
+  background: linear-gradient(135deg, #ff7a18, #ff4d6d);
+  color: white;
+}
+
+.page-hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.page-hero p {
+  font-size: 1.1rem;
+}
+
+/* =========================
+   QUIZ LEVELS
+========================= */
+.quiz-levels {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 30px 0;
+}
+
+.level-btn {
+  text-align: center;
+}
+
+.level-btn button {
+  background: linear-gradient(135deg, #ff7a18, #ff4d6d);
+  color: #fff;
+  min-width: 120px;
+}
+
+.level-btn button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.badge {
+  display: block;
+  margin: 10px auto 0;
+  width: 50px;
+  height: 50px;
+  transition: transform 0.3s ease;
+}
+
+.badge.unlocked {
+  transform: scale(1.2);
+}
+
+/* =========================
+   QUIZ BOX
+========================= */
+.quiz-box {
+  max-width: 700px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.quiz-box h2 {
+  margin-bottom: 15px;
+  color: #ff7a18;
+}
+
+#answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#answers button {
+  background: #f3f4f6;
+  padding: 12px;
+  text-align: left;
+}
+
+#answers button:hover:not(:disabled) {
+  background: #ffedd5;
+}
+
+.explanation {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #6b7280;
+  background: #fef3c7;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* =========================
+   QUIZ RESULT
+========================= */
+.quiz-result {
+  max-width: 500px;
+  margin: 20px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.quiz-result h2 {
+  color: #ff7a18;
+  margin-bottom: 15px;
+}
+
+/* =========================
+   CELEBRATION
+========================= */
+#celebration {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  text-align: center;
+  z-index: 1000;
+}
+
+#celebration h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #16a34a;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+  background: #111827;
+  color: #9ca3af;
+  padding: 40px 20px;
+  text-align: center;
+  margin-top: 80px;
+}
+
+/* .social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.social-icons a {
+  width: 36px;
+  height: 36px;
+  background: #1f2933;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+} */

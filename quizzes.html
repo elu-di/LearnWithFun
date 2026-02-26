@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Knowledge Quizzes</title>
+  <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="logo">🎓 Learn & Play</div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="learn.html">Learn</a>
+    <a href="games.html">Games</a>
+    <a href="quizzes.html" class="active">Quizzes</a>
+  </nav>
+</header>
+
+<div class="container">
+
+  <header class="page-hero">
+    <h1>Knowledge Quizzes</h1>
+    <p>Choose a difficulty level and test your understanding</p>
+  </header>
+
+  <!-- Quiz Levels -->
+  <section class="quiz-levels">
+    <div class="level-btn">
+      <button id="easyBtn" onclick="startQuiz('easy')">Easy</button>
+      <img id="easyBadge" class="badge hidden" src="assets/icons/badge-beginner.svg" alt="Beginner Badge">
+    </div>
+    <div class="level-btn">
+      <button id="mediumBtn" disabled>Medium 🔒</button>
+      <img id="mediumBadge" class="badge hidden" src="assets/icons/badge-intermediate.svg" alt="Intermediate Badge">
+    </div>
+    <div class="level-btn">
+      <button id="hardBtn" disabled>Hard 🔒</button>
+      <img id="hardBadge" class="badge hidden" src="assets/icons/badge-advanced.svg" alt="Advanced Badge">
+    </div>
+  </section>
+
+  <!-- Quiz Box -->
+  <section class="quiz-box hidden" id="quizBox">
+    <h2 id="question"></h2>
+    <div id="answers"></div>
+    <button id="nextBtn" onclick="nextQuestion()">Next</button>
+    <button id="backBtn" onclick="backToLevels()">Back</button>
+  </section>
+
+  <!-- Quiz Result -->
+  <section class="quiz-result hidden" id="resultBox">
+    <h2>Your Result</h2>
+    <p id="scoreText"></p>
+    <button onclick="backToLevels()">Back to Levels</button>
+  </section>
+
+</div>
+
+<!-- Celebration -->
+<div id="celebration" class="hidden">
+  <h2>🎉 Perfect Score!</h2>
+  <p>You answered all questions correctly.</p>
+  <button onclick="hideCelebration()">Close</button>
+</div>
+<canvas id="confettiCanvas"></canvas>
+
+   <footer style="background-color: #0f1626; color: #cfd8e3; text-align: center; padding: 30px 20px; font-family: Arial, sans-serif;">
+  <h3 style="margin-bottom: 10px;">Contact Us</h3>
+  <p style="margin: 5px 0;">Email: <a href="mailto:support@learnplay.com" style="color: #1e90ff; text-decoration: none;">support@learnplay.com</a></p>
+  <p style="margin: 5px 0;">Phone: <a href="tel:+1234567890" style="color: #1e90ff; text-decoration: none;">+251 9 567 89345
+
+</a></p>
+  <p style="margin: 5px 0;">Address:  Bole Sub-city, Woreda 04, Addis Ababa, Ethiopia</p>
+</footer>
+
+<script src="js/quiz.js"></script>
+</body>
+</html>
+
+
+
